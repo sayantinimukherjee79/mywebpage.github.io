@@ -1,0 +1,72 @@
+.nav{
+    display: flex;
+    color: rgba(0, 0, 0, 0.795);
+    background-color: rgba(229, 173, 173, 0.973);
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 50px;
+
+
+}
+
+.list{
+     display: flex;  /*place list items horizontally */ 
+     list-style: none;   /* remove bullet points */
+     margin: 0;
+     padding: 0;
+    /* removes default margine and padding */
+    gap: 40px;
+
+    
+}
+
+.btn{
+    color: white;
+    background-color: rgba(177, 76, 93, 0.767);
+    border-radius: 20px;
+    font-weight: bold;
+    border: none;/* removes border line */
+    height: 50px;
+    width: 150px;
+    font-size: 15px;
+
+
+}
+
+.hero {
+  background-image: url("https://media.istockphoto.com/id/1301592082/photo/beautiful-meadow-field-with-fresh-grass-and-yellow-dandelion-flowers-in-nature.webp?b=1&s=612x612&w=0&k=20&c=D2pZlBdxd1Pod9jvpA2GO5oTxaV9p45XKu0J2tYBEew=");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;       /* full screen height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center; 
+  padding-bottom: 150px;
+  color: rgba(175, 21, 47, 0.774);        /* text readable */
+}
+
+.btn1{
+    background-color: rgb(243, 243, 92);
+    border: none;
+    border-radius: 20px;
+    height: 30px;
+    width: 150px;
+    font-size: 17px;
+}
+
+.btn1:hover{
+    background-color: rgba(255, 166, 0, 0.863);
+    color: green;
+}
+
+.btn:hover{
+    background-color: rgba(49, 212, 212, 0.822);
+    color:black;
+}
+
+
+.ab:hover{
+    color: rgba(128, 0, 0, 0.459);
+}
